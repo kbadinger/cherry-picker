@@ -1,0 +1,342 @@
+﻿<html DIR="LTR" xmlns:tool="http://www.microsoft.com/tooltip" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ddue="http://ddue.schemas.microsoft.com/authoring/2003/5" xmlns:MSHelp="http://msdn.microsoft.com/mshelp">
+  <head>
+    <META HTTP-EQUIV="Content-Type" CONTENT="text/html; CHARSET=utf-8" />
+    <META NAME="save" CONTENT="history" />
+    <title>Setting the Connection Properties</title>
+    
+    <link rel="stylesheet" type="text/css" href="../local/Classic.css">
+      
+    </link>
+    
+    <script src="../local/script_loc.js">
+      
+    </script>
+    <script src="../local/script_main.js">
+      
+    </script>
+  </head>
+  <body style="display: none;">
+    <!--Topic built:1/12/2006-->
+<input type="hidden" id="userDataCache" class="userDataStyle">
+    </input>
+    <input type="hidden" id="hiddenScrollOffset">
+    </input>
+    <div id="header">
+      <table>
+
+        <tr>
+          <td align="left">
+            <span id="headerBold">Setting the Connection Properties</span>
+          </td>
+        </tr>
+      </table>
+      <IMG id="SeeAlso1" style="display:none; height:0; width:0;" src="../local/SeeAlso1a.gif">
+        
+      </IMG>
+      <IMG id="SeeAlso2" style="display:none; height:0; width:0;" src="../local/SeeAlso1c.gif">
+        
+      </IMG>
+      <IMG id="Filter1" style="display:none; height:0; width:0;" src="../local/Filter1a.gif">
+        
+      </IMG>
+      <IMG id="Filter2" style="display:none; height:0; width:0;" src="../local/Filter1c.gif">
+        
+      </IMG>
+      <span style="display:none" id="languageSpan">
+        <h1 class="heading">
+          Language
+        </h1>
+        <div id="selectLanguage" class="section">
+          <div class="languageFilter" id="VisualBasic" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            Visual Basic
+          </div>
+          <div class="languageFilter" id="CSharp" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            C#
+          </div>
+          <div class="languageFilter" id="ManagedCPlusPlus" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            C++
+          </div>
+          <div class="languageFilter" id="JSharp" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            J#
+          </div>
+          <div class="languageFilter" id="JScript" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            JScript
+          </div>
+          <div class="languageFilter" id="all" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            (Show All)
+          </div>
+        </div>
+      </span>
+    </div>
+    <div id="mainSection">
+      <div id="allHistory" class="saveHistory" onsave="saveAll()" onload="loadAll()">
+      </div>
+      <font color="DarkGray"></font><p /><p />
+      <div id="introductionSection" class="section">
+    <p>The connection string properties can be specified in various ways: </p>
+    <ul><li>
+        As name=value properties in the connection URL when connecting using the <b>DriverManager</b> class.<br></br>
+      </li><li>
+        As name=value properties in the <i>Properties</i> parameter of the <b>Connect</b> method in the <b>DriverManager</b> class. <br></br>
+      </li><li>
+        As values in the appropriate setter method of the driver's data source. For example: <br></br>
+        <div class="sampleCode"><span codeLanguage="other"><pre><b>datasource.setServerName(value)</b>
+<b>datasource.setDatabaseName(value)</b></pre></span></div>
+      </li></ul>
+    <p>Property names are case-insensitive, and duplicate property names are resolved in the following order:</p>
+    <ol><li>
+        API arguments (like user and password)<br></br>
+      </li><li>
+        Property collection<br></br>
+      </li><li>
+        Last instance in the connection string<br></br>
+      </li></ol>
+    <p>In addition, unknown values are allowed for the property names, and their values are not validated by the JDBC driver for case sensitivity.</p>
+    <p>Synonyms are allowed and are resolved in order like duplicate property names.</p>
+    <p>The following table lists all of the currently available connection string properties for the JDBC driver:</p>
+    <h2 class="heading"></h2><table cellspacing="0" cellpadding="0" border="1" style="background-color: #CCCCCC;"><tr>
+          <th>
+            Property
+          </th>
+          <th>
+            Type
+          </th>
+          <th>
+            Default
+          </th>
+          <th>
+            Description
+          </th>
+        </tr><tr>
+        <td>
+          <p>applicationName</p>
+        </td>
+        <td>
+          <p>String </p>
+          <p>[&lt;=128 char]</p>
+        </td>
+        <td>
+          <p>null</p>
+        </td>
+        <td>
+          <p>The application name, or "Microsoft SQL Server 2005 JDBC Driver" if no name is provided. Used to identify the specific application in various SQL Server profiling and logging tools.</p>
+        </td>
+      </tr><tr>
+        <td>
+          <p>databaseName, database</p>
+        </td>
+        <td>
+          <p>String</p>
+          <p>[&lt;=128 char]</p>
+        </td>
+        <td>
+          <p>null</p>
+        </td>
+        <td>
+          <p>The name of the database to connect to. If not stated, a connection is made to the default database.</p>
+        </td>
+      </tr><tr>
+        <td>
+          <p>instanceName</p>
+        </td>
+        <td>
+          <p>String</p>
+          <p>[&lt;=128 char]</p>
+        </td>
+        <td>
+          <p>null</p>
+        </td>
+        <td>
+          <p>The SQL Server 2000 or SQL Server 2005 instance name to connect to. When not specified, a connection is made to the default instance. For the case where both the instanceName and port are specified, see the notes for port.</p>
+        </td>
+      </tr><tr>
+        <td>
+          <p>integratedSecurity</p>
+        </td>
+        <td>
+          <p>boolean</p>
+          <p>["true"|"false"]</p>
+        </td>
+        <td>
+          <p>false</p>
+        </td>
+        <td>
+          <p>Only the value "false" is currently supported. If set to "true," an exception will occur.</p>
+        </td>
+      </tr><tr>
+        <td>
+          <p>lastUpdateCount</p>
+        </td>
+        <td>
+          <p>boolean</p>
+          <p>["true"|"false"]</p>
+        </td>
+        <td>
+          <p>false</p>
+        </td>
+        <td>
+          <p>Set to "true" to have the driver return only the last update count. For example, this property can be used if update counts from triggers should not be returned to the application. The default is to return all update counts.</p>
+        </td>
+      </tr><tr>
+        <td>
+          <p>lockTimeout</p>
+        </td>
+        <td>
+          <p>int</p>
+        </td>
+        <td>
+          <p>-1</p>
+        </td>
+        <td>
+          <p>The number of milliseconds to wait before the database reports a lock time-out. The default behavior is to wait indefinitely. If specified, this value will be the default for all statements on the connection. Note that <code>Statement.setQueryTimeout()</code> can be used to set the time-out for specific statements. The value can be 0, which specifies no wait.</p>
+        </td>
+      </tr><tr>
+        <td>
+          <p>loginTimeout</p>
+        </td>
+        <td>
+          <p>int [&gt;=0..65535]</p>
+        </td>
+        <td>
+          <p>0</p>
+        </td>
+        <td>
+          <p>The number of seconds the driver should wait before timing out a failed connection. A zero value indicates no time-out value. A non-zero value is the number of seconds the driver should wait before timing out a failed connection.</p>
+        </td>
+      </tr><tr>
+        <td>
+          <p>password</p>
+        </td>
+        <td>
+          <p>String </p>
+          <p>[&lt;=128 char]</p>
+        </td>
+        <td>
+          <p>null</p>
+        </td>
+        <td>
+          <p>The database password.</p>
+        </td>
+      </tr><tr>
+        <td>
+          <p>portNumber, port</p>
+        </td>
+        <td>
+          <p>int [&gt;=0..65535]</p>
+        </td>
+        <td>
+          <p>1433</p>
+        </td>
+        <td>
+          <p>The port where SQL Server is listening. If the port number is specified in the connection string then no request to sqlbrowser is made. When the port and instanceName are both specified, the connection is made to the specified port but the instanceName is validated and an error is thrown it doesn't match the port.</p>
+          <div style="margin: .5em 1.5em .5em 1.5em"><b>Important: </b>
+            It is recommended that the port number always be specified as it is more secure than using sqlbrowser.<p></p>
+          </div>
+        </td>
+      </tr><tr>
+        <td>
+          <p>selectMethod</p>
+        </td>
+        <td>
+          <p>String</p>
+          <p>["direct"|"cursor"]</p>
+        </td>
+        <td>
+          <p>direct</p>
+        </td>
+        <td>
+          <p>If this property is set to "cursor," a database cursor is created for each query that is created on the connection for TYPE_FORWARD_ONLY, CONCUR_READ_ONLY cursors. This property is typically required only if the application is generating very large result sets that cannot be fully contained in client memory. When this property is set, only a limited number of result set rows are retained in client memory. The default behavior is that all result set rows are retained in client memory. This behavior provides the fastest performance when the application is to process all rows.</p>
+        </td>
+      </tr><tr>
+        <td>
+          <p>sendStringParametersAsUnicode</p>
+        </td>
+        <td>
+          <p>boolean</p>
+          <p>["true"|"false"]</p>
+        </td>
+        <td>
+          <p>true</p>
+        </td>
+        <td>
+          <p>Set to "false" to specify that prepared parameters for character data are sent as ASCII instead of Unicode. This parameter can improve performance for character data index lookup on non-Unicode, SQL Server 2000 or  tables. For example, ASCII row keys can be compared directly without the overhead of conversion from Unicode. For more information, see the Microsoft discussion at <a href="http://support.microsoft.com/kb/271566" target="_blank" alt=""><linkText xmlns="http://ddue.schemas.microsoft.com/authoring/2003/5">support.microsoft.com/kb/271566</linkText></a>.</p>
+        </td>
+      </tr><tr>
+        <td>
+          <p>serverName, server</p>
+        </td>
+        <td>
+          <p>String</p>
+        </td>
+        <td>
+          <p>null</p>
+        </td>
+        <td>
+          <p>The computer that is running SQL Server.</p>
+        </td>
+      </tr><tr>
+        <td>
+          <p>user, userName</p>
+        </td>
+        <td>
+          <p>String </p>
+          <p>[&lt;=128 char]</p>
+        </td>
+        <td>
+          <p>null</p>
+        </td>
+        <td>
+          <p>The database user.</p>
+        </td>
+      </tr><tr>
+        <td>
+          <p>workstationID</p>
+        </td>
+        <td>
+          <p>String </p>
+          <p>[&lt;=128 char]</p>
+        </td>
+        <td>
+          <p>null</p>
+        </td>
+        <td>
+          <p>The workstation ID, or "WSID Not Available" if none is available. Used to identify the specific workstation in various SQL Server profiling and logging tools.</p>
+        </td>
+      </tr><tr>
+        <td>
+          <p>xopenStates</p>
+        </td>
+        <td>
+          <p>boolean</p>
+          <p>["true"|"false"]</p>
+        </td>
+        <td>
+          <p>false</p>
+        </td>
+        <td>
+          <p>Set to "true" to specify that the driver returns XOPEN-compliant state codes in exceptions. The default is to return SQL 99 state codes.</p>
+        </td>
+      </tr></table>
+  </div>
+      <span id="seeAlsoSpan">
+        <h1 class="heading">
+          See Also
+        </h1>
+        <div id="seeAlsoSection" class="section">
+          <a href="94bcfbe3-f00e-4774-bda8-bb7577518fec.htm">Connecting to SQL Server with the JDBC Driver</a>
+        </div>
+      </span>
+      <!--[if gte IE 5]>
+			<tool:tip element="seeAlsoToolTip" avoidmouse="false"/><tool:tip element="languageFilterToolTip" avoidmouse="false"/>
+		<![endif]-->
+      <div id="footer" class="section">
+        <hr /><A NAME="feedback"></A><span id="fb" class="feedbackcss"></span>
+		<a href="9bad553b-9e70-4696-8499-2e35f772a1e0.htm">
+			
+			© 2006 Microsoft Corporation. All rights reserved.
+		</a>
+ 	
+      </div>
+    </div>
+  </body>
+</html>

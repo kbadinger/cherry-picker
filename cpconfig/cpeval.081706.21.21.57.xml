@@ -1,0 +1,603 @@
+<sixx.object sixx.id="0" sixx.type="Dictionary" >
+	<sixx.object sixx.id="1" sixx.type="Association" >
+		<sixx.object sixx.id="2" sixx.name="key" sixx.type="String" >GIGM</sixx.object>
+		<sixx.object sixx.id="3" sixx.name="value" sixx.type="Dictionary" >
+			<sixx.object sixx.id="4" sixx.type="Association" >
+				<sixx.object sixx.id="5" sixx.name="key" sixx.type="String" >1/20/06</sixx.object>
+				<sixx.object sixx.id="6" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.id="7" sixx.name="symbol" sixx.type="String" >GIGM</sixx.object>
+					<sixx.object sixx.id="8" sixx.name="sdate" sixx.type="String" >1/20/06</sixx.object>
+					<sixx.object sixx.id="9" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.id="10" sixx.name="year" sixx.type="SmallInteger" >1900</sixx.object>
+						<sixx.object sixx.id="11" sixx.name="month" sixx.type="SmallInteger" >1</sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.id="12" sixx.name="hour" sixx.type="SmallInteger" >11</sixx.object>
+						<sixx.object sixx.id="13" sixx.name="minute" sixx.type="SmallInteger" >41</sixx.object>
+						<sixx.object sixx.id="14" sixx.name="second" sixx.type="SmallInteger" >0</sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.id="15" sixx.name="cachedSeconds" sixx.type="UndefinedObject" >nil</sixx.object>
+					</sixx.object>
+					<sixx.object sixx.idref="9" sixx.name="maxtime" ></sixx.object>
+					<sixx.object sixx.id="16" sixx.name="skip" sixx.type="False" >false</sixx.object>
+					<sixx.object sixx.id="17" sixx.name="minp" sixx.type="Double" >4.61d</sixx.object>
+					<sixx.object sixx.idref="17" sixx.name="maxp" ></sixx.object>
+				</sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="18" sixx.type="Association" >
+		<sixx.object sixx.id="19" sixx.name="key" sixx.type="String" >SCMR</sixx.object>
+		<sixx.object sixx.id="20" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="21" sixx.type="Association" >
+		<sixx.object sixx.id="22" sixx.name="key" sixx.type="String" >INSM</sixx.object>
+		<sixx.object sixx.id="23" sixx.name="value" sixx.type="Dictionary" >
+			<sixx.object sixx.id="24" sixx.type="Association" >
+				<sixx.object sixx.id="25" sixx.name="key" sixx.type="String" >1/20/06</sixx.object>
+				<sixx.object sixx.id="26" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.id="27" sixx.name="symbol" sixx.type="String" >INSM</sixx.object>
+					<sixx.object sixx.idref="8" sixx.name="sdate" ></sixx.object>
+					<sixx.object sixx.id="28" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.id="29" sixx.name="hour" sixx.type="SmallInteger" >10</sixx.object>
+						<sixx.object sixx.id="30" sixx.name="minute" sixx.type="SmallInteger" >12</sixx.object>
+						<sixx.object sixx.id="31" sixx.name="second" sixx.type="SmallInteger" >45</sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="32" sixx.name="maxtime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="29" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="33" sixx.name="minute" sixx.type="SmallInteger" >26</sixx.object>
+						<sixx.object sixx.id="34" sixx.name="second" sixx.type="SmallInteger" >30</sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="35" sixx.name="skip" sixx.type="True" >true</sixx.object>
+					<sixx.object sixx.id="36" sixx.name="minp" sixx.type="Double" >2.68d</sixx.object>
+					<sixx.object sixx.id="37" sixx.name="maxp" sixx.type="Double" >2.75d</sixx.object>
+				</sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="38" sixx.type="Association" >
+		<sixx.object sixx.id="39" sixx.name="key" sixx.type="String" >GNTA</sixx.object>
+		<sixx.object sixx.id="40" sixx.name="value" sixx.type="Dictionary" >
+			<sixx.object sixx.id="41" sixx.type="Association" >
+				<sixx.object sixx.idref="5" sixx.name="key" ></sixx.object>
+				<sixx.object sixx.id="42" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.id="43" sixx.name="symbol" sixx.type="String" >GNTA</sixx.object>
+					<sixx.object sixx.idref="8" sixx.name="sdate" ></sixx.object>
+					<sixx.object sixx.id="44" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.id="45" sixx.name="hour" sixx.type="SmallInteger" >9</sixx.object>
+						<sixx.object sixx.id="46" sixx.name="minute" sixx.type="SmallInteger" >46</sixx.object>
+						<sixx.object sixx.idref="34" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="47" sixx.name="maxtime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="12" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="48" sixx.name="minute" sixx.type="SmallInteger" >28</sixx.object>
+						<sixx.object sixx.idref="31" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.idref="16" sixx.name="skip" ></sixx.object>
+					<sixx.object sixx.id="49" sixx.name="minp" sixx.type="Double" >1.93d</sixx.object>
+					<sixx.object sixx.id="50" sixx.name="maxp" sixx.type="Double" >2.08d</sixx.object>
+				</sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="51" sixx.type="Association" >
+		<sixx.object sixx.id="52" sixx.name="key" sixx.type="String" >VTSS</sixx.object>
+		<sixx.object sixx.id="53" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="54" sixx.type="Association" >
+		<sixx.object sixx.id="55" sixx.name="key" sixx.type="String" >TASR</sixx.object>
+		<sixx.object sixx.id="56" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="57" sixx.type="Association" >
+		<sixx.object sixx.id="58" sixx.name="key" sixx.type="String" >ENZN</sixx.object>
+		<sixx.object sixx.id="59" sixx.name="value" sixx.type="Dictionary" >
+			<sixx.object sixx.id="60" sixx.type="Association" >
+				<sixx.object sixx.idref="25" sixx.name="key" ></sixx.object>
+				<sixx.object sixx.id="61" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.id="62" sixx.name="symbol" sixx.type="String" >ENZN</sixx.object>
+					<sixx.object sixx.idref="8" sixx.name="sdate" ></sixx.object>
+					<sixx.object sixx.id="63" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="45" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="64" sixx.name="minute" sixx.type="SmallInteger" >53</sixx.object>
+						<sixx.object sixx.id="65" sixx.name="second" sixx.type="SmallInteger" >15</sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="66" sixx.name="maxtime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="12" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="67" sixx.name="minute" sixx.type="SmallInteger" >22</sixx.object>
+						<sixx.object sixx.idref="65" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.idref="16" sixx.name="skip" ></sixx.object>
+					<sixx.object sixx.id="68" sixx.name="minp" sixx.type="Double" >7.93d</sixx.object>
+					<sixx.object sixx.id="69" sixx.name="maxp" sixx.type="Double" >8.15d</sixx.object>
+				</sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="70" sixx.type="Association" >
+		<sixx.object sixx.id="71" sixx.name="key" sixx.type="String" >CPWR</sixx.object>
+		<sixx.object sixx.id="72" sixx.name="value" sixx.type="Dictionary" >
+			<sixx.object sixx.id="73" sixx.type="Association" >
+				<sixx.object sixx.id="74" sixx.name="key" sixx.type="String" >1/12/06</sixx.object>
+				<sixx.object sixx.id="75" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.idref="71" sixx.name="symbol" ></sixx.object>
+					<sixx.object sixx.idref="74" sixx.name="sdate" ></sixx.object>
+					<sixx.object sixx.id="76" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="45" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="77" sixx.name="minute" sixx.type="SmallInteger" >49</sixx.object>
+						<sixx.object sixx.idref="31" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="78" sixx.name="maxtime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="29" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="79" sixx.name="minute" sixx.type="SmallInteger" >2</sixx.object>
+						<sixx.object sixx.idref="34" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.idref="35" sixx.name="skip" ></sixx.object>
+					<sixx.object sixx.id="80" sixx.name="minp" sixx.type="Double" >8.18d</sixx.object>
+					<sixx.object sixx.id="81" sixx.name="maxp" sixx.type="Double" >8.29d</sixx.object>
+				</sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="82" sixx.type="Association" >
+		<sixx.object sixx.id="83" sixx.name="key" sixx.type="String" >BKHM</sixx.object>
+		<sixx.object sixx.id="84" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="85" sixx.type="Association" >
+		<sixx.object sixx.id="86" sixx.name="key" sixx.type="String" >CRAY</sixx.object>
+		<sixx.object sixx.id="87" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="88" sixx.type="Association" >
+		<sixx.object sixx.id="89" sixx.name="key" sixx.type="String" >BRCD</sixx.object>
+		<sixx.object sixx.id="90" sixx.name="value" sixx.type="Dictionary" >
+			<sixx.object sixx.id="91" sixx.type="Association" >
+				<sixx.object sixx.idref="8" sixx.name="key" ></sixx.object>
+				<sixx.object sixx.id="92" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.idref="89" sixx.name="symbol" ></sixx.object>
+					<sixx.object sixx.idref="8" sixx.name="sdate" ></sixx.object>
+					<sixx.object sixx.id="93" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="30" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="94" sixx.name="minute" sixx.type="SmallInteger" >24</sixx.object>
+						<sixx.object sixx.idref="34" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="95" sixx.name="maxtime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="29" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.idref="34" sixx.name="minute" ></sixx.object>
+						<sixx.object sixx.idref="31" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.idref="16" sixx.name="skip" ></sixx.object>
+					<sixx.object sixx.id="96" sixx.name="minp" sixx.type="Double" >4.48d</sixx.object>
+					<sixx.object sixx.id="97" sixx.name="maxp" sixx.type="Double" >4.57d</sixx.object>
+				</sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="98" sixx.type="Association" >
+		<sixx.object sixx.id="99" sixx.name="key" sixx.type="String" >CHINA</sixx.object>
+		<sixx.object sixx.id="100" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="101" sixx.type="Association" >
+		<sixx.object sixx.id="102" sixx.name="key" sixx.type="String" >AATI</sixx.object>
+		<sixx.object sixx.id="103" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="104" sixx.type="Association" >
+		<sixx.object sixx.id="105" sixx.name="key" sixx.type="String" >ATML</sixx.object>
+		<sixx.object sixx.id="106" sixx.name="value" sixx.type="Dictionary" >
+			<sixx.object sixx.id="107" sixx.type="Association" >
+				<sixx.object sixx.idref="74" sixx.name="key" ></sixx.object>
+				<sixx.object sixx.id="108" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.id="109" sixx.name="symbol" sixx.type="String" >ATML</sixx.object>
+					<sixx.object sixx.idref="74" sixx.name="sdate" ></sixx.object>
+					<sixx.object sixx.id="110" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="12" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.idref="79" sixx.name="minute" ></sixx.object>
+						<sixx.object sixx.idref="65" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="111" sixx.name="maxtime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="30" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="112" sixx.name="minute" sixx.type="SmallInteger" >32</sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.idref="35" sixx.name="skip" ></sixx.object>
+					<sixx.object sixx.id="113" sixx.name="minp" sixx.type="Double" >3.69d</sixx.object>
+					<sixx.object sixx.id="114" sixx.name="maxp" sixx.type="Double" >3.72d</sixx.object>
+				</sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="115" sixx.type="Association" >
+		<sixx.object sixx.id="116" sixx.name="key" sixx.type="String" >TFSM</sixx.object>
+		<sixx.object sixx.id="117" sixx.name="value" sixx.type="Dictionary" >
+			<sixx.object sixx.id="118" sixx.type="Association" >
+				<sixx.object sixx.id="119" sixx.name="key" sixx.type="String" >1/17/06</sixx.object>
+				<sixx.object sixx.id="120" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.idref="116" sixx.name="symbol" ></sixx.object>
+					<sixx.object sixx.idref="119" sixx.name="sdate" ></sixx.object>
+					<sixx.object sixx.id="121" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="29" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="122" sixx.name="minute" sixx.type="SmallInteger" >55</sixx.object>
+						<sixx.object sixx.idref="34" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="123" sixx.name="maxtime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="12" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="124" sixx.name="minute" sixx.type="SmallInteger" >43</sixx.object>
+						<sixx.object sixx.idref="34" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.idref="35" sixx.name="skip" ></sixx.object>
+					<sixx.object sixx.id="125" sixx.name="minp" sixx.type="Double" >9.05d</sixx.object>
+					<sixx.object sixx.id="126" sixx.name="maxp" sixx.type="Double" >9.43d</sixx.object>
+				</sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="127" sixx.type="Association" >
+		<sixx.object sixx.id="128" sixx.name="key" sixx.type="String" >QLTI</sixx.object>
+		<sixx.object sixx.id="129" sixx.name="value" sixx.type="Dictionary" >
+			<sixx.object sixx.id="130" sixx.type="Association" >
+				<sixx.object sixx.idref="119" sixx.name="key" ></sixx.object>
+				<sixx.object sixx.id="131" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.idref="128" sixx.name="symbol" ></sixx.object>
+					<sixx.object sixx.idref="119" sixx.name="sdate" ></sixx.object>
+					<sixx.object sixx.id="132" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="30" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.idref="13" sixx.name="minute" ></sixx.object>
+						<sixx.object sixx.idref="34" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="133" sixx.name="maxtime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="12" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="134" sixx.name="minute" sixx.type="SmallInteger" >33</sixx.object>
+						<sixx.object sixx.idref="34" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.idref="35" sixx.name="skip" ></sixx.object>
+					<sixx.object sixx.id="135" sixx.name="minp" sixx.type="Double" >6.75d</sixx.object>
+					<sixx.object sixx.id="136" sixx.name="maxp" sixx.type="Double" >6.75d</sixx.object>
+				</sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="137" sixx.type="Association" >
+		<sixx.object sixx.id="138" sixx.name="key" sixx.type="String" >FNSR</sixx.object>
+		<sixx.object sixx.id="139" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="140" sixx.type="Association" >
+		<sixx.object sixx.id="141" sixx.name="key" sixx.type="String" >CRUS</sixx.object>
+		<sixx.object sixx.id="142" sixx.name="value" sixx.type="Dictionary" >
+			<sixx.object sixx.id="143" sixx.type="Association" >
+				<sixx.object sixx.idref="74" sixx.name="key" ></sixx.object>
+				<sixx.object sixx.id="144" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.idref="141" sixx.name="symbol" ></sixx.object>
+					<sixx.object sixx.idref="74" sixx.name="sdate" ></sixx.object>
+					<sixx.object sixx.id="145" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="45" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="146" sixx.name="minute" sixx.type="SmallInteger" >40</sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="147" sixx.name="maxtime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="45" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.idref="46" sixx.name="minute" ></sixx.object>
+						<sixx.object sixx.idref="34" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.idref="35" sixx.name="skip" ></sixx.object>
+					<sixx.object sixx.id="148" sixx.name="minp" sixx.type="Double" >8.09d</sixx.object>
+					<sixx.object sixx.id="149" sixx.name="maxp" sixx.type="Double" >8.45d</sixx.object>
+				</sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="150" sixx.type="Association" >
+		<sixx.object sixx.id="151" sixx.name="key" sixx.type="String" >ARTG</sixx.object>
+		<sixx.object sixx.id="152" sixx.name="value" sixx.type="Dictionary" >
+			<sixx.object sixx.id="153" sixx.type="Association" >
+				<sixx.object sixx.id="154" sixx.name="key" sixx.type="String" >1/9/06</sixx.object>
+				<sixx.object sixx.id="155" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.id="156" sixx.name="symbol" sixx.type="String" >ARTG</sixx.object>
+					<sixx.object sixx.idref="154" sixx.name="sdate" ></sixx.object>
+					<sixx.object sixx.id="157" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="30" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="158" sixx.name="minute" sixx.type="SmallInteger" >47</sixx.object>
+						<sixx.object sixx.idref="31" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="159" sixx.name="maxtime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.id="160" sixx.name="hour" sixx.type="SmallInteger" >14</sixx.object>
+						<sixx.object sixx.id="161" sixx.name="minute" sixx.type="SmallInteger" >17</sixx.object>
+						<sixx.object sixx.idref="65" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.idref="35" sixx.name="skip" ></sixx.object>
+					<sixx.object sixx.id="162" sixx.name="minp" sixx.type="Double" >2.21d</sixx.object>
+					<sixx.object sixx.id="163" sixx.name="maxp" sixx.type="Double" >2.32d</sixx.object>
+				</sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="164" sixx.type="Association" >
+		<sixx.object sixx.id="165" sixx.name="key" sixx.type="String" >ABLE</sixx.object>
+		<sixx.object sixx.id="166" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="167" sixx.type="Association" >
+		<sixx.object sixx.id="168" sixx.name="key" sixx.type="String" >AVII</sixx.object>
+		<sixx.object sixx.id="169" sixx.name="value" sixx.type="Dictionary" >
+			<sixx.object sixx.id="170" sixx.type="Association" >
+				<sixx.object sixx.idref="74" sixx.name="key" ></sixx.object>
+				<sixx.object sixx.id="171" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.id="172" sixx.name="symbol" sixx.type="String" >AVII</sixx.object>
+					<sixx.object sixx.idref="74" sixx.name="sdate" ></sixx.object>
+					<sixx.object sixx.id="173" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="29" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.idref="77" sixx.name="minute" ></sixx.object>
+						<sixx.object sixx.idref="34" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="174" sixx.name="maxtime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="12" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.idref="30" sixx.name="minute" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.idref="35" sixx.name="skip" ></sixx.object>
+					<sixx.object sixx.id="175" sixx.name="minp" sixx.type="Double" >4.65d</sixx.object>
+					<sixx.object sixx.id="176" sixx.name="maxp" sixx.type="Double" >4.73d</sixx.object>
+				</sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="177" sixx.type="Association" >
+				<sixx.object sixx.idref="119" sixx.name="key" ></sixx.object>
+				<sixx.object sixx.id="178" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.idref="168" sixx.name="symbol" ></sixx.object>
+					<sixx.object sixx.idref="119" sixx.name="sdate" ></sixx.object>
+					<sixx.object sixx.id="179" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="12" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="180" sixx.name="minute" sixx.type="SmallInteger" >57</sixx.object>
+						<sixx.object sixx.idref="65" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="181" sixx.name="maxtime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.id="182" sixx.name="hour" sixx.type="SmallInteger" >13</sixx.object>
+						<sixx.object sixx.id="183" sixx.name="minute" sixx.type="SmallInteger" >44</sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.idref="35" sixx.name="skip" ></sixx.object>
+					<sixx.object sixx.id="184" sixx.name="minp" sixx.type="Double" >5.96d</sixx.object>
+					<sixx.object sixx.id="185" sixx.name="maxp" sixx.type="Double" >5.99d</sixx.object>
+				</sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="186" sixx.type="Association" >
+		<sixx.object sixx.id="187" sixx.name="key" sixx.type="String" >LVLT</sixx.object>
+		<sixx.object sixx.id="188" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="189" sixx.type="Association" >
+		<sixx.object sixx.id="190" sixx.name="key" sixx.type="String" >EXTR</sixx.object>
+		<sixx.object sixx.id="191" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="192" sixx.type="Association" >
+		<sixx.object sixx.id="193" sixx.name="key" sixx.type="String" >AKS</sixx.object>
+		<sixx.object sixx.id="194" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="195" sixx.type="Association" >
+		<sixx.object sixx.id="196" sixx.name="key" sixx.type="String" >COGO</sixx.object>
+		<sixx.object sixx.id="197" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="198" sixx.type="Association" >
+		<sixx.object sixx.id="199" sixx.name="key" sixx.type="String" >HLTH</sixx.object>
+		<sixx.object sixx.id="200" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="201" sixx.type="Association" >
+		<sixx.object sixx.id="202" sixx.name="key" sixx.type="String" >NOVL</sixx.object>
+		<sixx.object sixx.id="203" sixx.name="value" sixx.type="Dictionary" >
+			<sixx.object sixx.id="204" sixx.type="Association" >
+				<sixx.object sixx.idref="8" sixx.name="key" ></sixx.object>
+				<sixx.object sixx.id="205" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.idref="202" sixx.name="symbol" ></sixx.object>
+					<sixx.object sixx.idref="8" sixx.name="sdate" ></sixx.object>
+					<sixx.object sixx.id="206" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="29" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="207" sixx.name="minute" sixx.type="SmallInteger" >23</sixx.object>
+						<sixx.object sixx.idref="31" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="208" sixx.name="maxtime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="12" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.idref="30" sixx.name="minute" ></sixx.object>
+						<sixx.object sixx.idref="34" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.idref="35" sixx.name="skip" ></sixx.object>
+					<sixx.object sixx.id="209" sixx.name="minp" sixx.type="Double" >8.93d</sixx.object>
+					<sixx.object sixx.id="210" sixx.name="maxp" sixx.type="Double" >8.98d</sixx.object>
+				</sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="211" sixx.type="Association" >
+		<sixx.object sixx.id="212" sixx.name="key" sixx.type="String" >CPST</sixx.object>
+		<sixx.object sixx.id="213" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="214" sixx.type="Association" >
+		<sixx.object sixx.id="215" sixx.name="key" sixx.type="String" >COMS</sixx.object>
+		<sixx.object sixx.id="216" sixx.name="value" sixx.type="Dictionary" >
+			<sixx.object sixx.id="217" sixx.type="Association" >
+				<sixx.object sixx.idref="119" sixx.name="key" ></sixx.object>
+				<sixx.object sixx.id="218" sixx.name="value" sixx.type="CpEvaluation" >
+					<sixx.object sixx.idref="215" sixx.name="symbol" ></sixx.object>
+					<sixx.object sixx.idref="119" sixx.name="sdate" ></sixx.object>
+					<sixx.object sixx.id="219" sixx.name="mintime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="12" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.id="220" sixx.name="minute" sixx.type="SmallInteger" >27</sixx.object>
+						<sixx.object sixx.idref="65" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.id="221" sixx.name="maxtime" sixx.type="Timestamp" >
+						<sixx.object sixx.idref="10" sixx.name="year" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="month" ></sixx.object>
+						<sixx.object sixx.idref="11" sixx.name="day" ></sixx.object>
+						<sixx.object sixx.idref="30" sixx.name="hour" ></sixx.object>
+						<sixx.object sixx.idref="182" sixx.name="minute" ></sixx.object>
+						<sixx.object sixx.idref="65" sixx.name="second" ></sixx.object>
+						<sixx.object sixx.idref="14" sixx.name="millisecond" ></sixx.object>
+						<sixx.object sixx.idref="15" sixx.name="cachedSeconds" ></sixx.object>
+					</sixx.object>
+					<sixx.object sixx.idref="35" sixx.name="skip" ></sixx.object>
+					<sixx.object sixx.id="222" sixx.name="minp" sixx.type="Double" >4.27d</sixx.object>
+					<sixx.object sixx.id="223" sixx.name="maxp" sixx.type="Double" >4.27d</sixx.object>
+				</sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="224" sixx.type="Association" >
+		<sixx.object sixx.id="225" sixx.name="key" sixx.type="String" >AMCC</sixx.object>
+		<sixx.object sixx.id="226" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="227" sixx.type="Association" >
+		<sixx.object sixx.id="228" sixx.name="key" sixx.type="String" >MOVI</sixx.object>
+		<sixx.object sixx.id="229" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="230" sixx.type="Association" >
+		<sixx.object sixx.id="231" sixx.name="key" sixx.type="String" >SAPE</sixx.object>
+		<sixx.object sixx.id="232" sixx.name="value" sixx.type="Dictionary" >
+		</sixx.object>
+	</sixx.object>
+</sixx.object>

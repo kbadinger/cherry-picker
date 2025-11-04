@@ -1,0 +1,195 @@
+﻿<html DIR="LTR" xmlns:tool="http://www.microsoft.com/tooltip" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ddue="http://ddue.schemas.microsoft.com/authoring/2003/5" xmlns:MSHelp="http://msdn.microsoft.com/mshelp">
+  <head>
+    <META HTTP-EQUIV="Content-Type" CONTENT="text/html; CHARSET=utf-8" />
+    <META NAME="save" CONTENT="history" />
+    <title>Understanding Transactions</title>
+    
+    <link rel="stylesheet" type="text/css" href="../local/Classic.css">
+      
+    </link>
+    
+    <script src="../local/script_loc.js">
+      
+    </script>
+    <script src="../local/script_main.js">
+      
+    </script>
+  </head>
+  <body style="display: none;">
+    <!--Topic built:1/12/2006-->
+<input type="hidden" id="userDataCache" class="userDataStyle">
+    </input>
+    <input type="hidden" id="hiddenScrollOffset">
+    </input>
+    <div id="header">
+      <table>
+
+        <tr>
+          <td align="left">
+            <span id="headerBold">Understanding Transactions</span>
+          </td>
+        </tr>
+      </table>
+      <IMG id="SeeAlso1" style="display:none; height:0; width:0;" src="../local/SeeAlso1a.gif">
+        
+      </IMG>
+      <IMG id="SeeAlso2" style="display:none; height:0; width:0;" src="../local/SeeAlso1c.gif">
+        
+      </IMG>
+      <IMG id="Filter1" style="display:none; height:0; width:0;" src="../local/Filter1a.gif">
+        
+      </IMG>
+      <IMG id="Filter2" style="display:none; height:0; width:0;" src="../local/Filter1c.gif">
+        
+      </IMG>
+      <span style="display:none" id="languageSpan">
+        <h1 class="heading">
+          Language
+        </h1>
+        <div id="selectLanguage" class="section">
+          <div class="languageFilter" id="VisualBasic" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            Visual Basic
+          </div>
+          <div class="languageFilter" id="CSharp" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            C#
+          </div>
+          <div class="languageFilter" id="ManagedCPlusPlus" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            C++
+          </div>
+          <div class="languageFilter" id="JSharp" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            J#
+          </div>
+          <div class="languageFilter" id="JScript" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            JScript
+          </div>
+          <div class="languageFilter" id="all" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            (Show All)
+          </div>
+        </div>
+      </span>
+    </div>
+    <div id="mainSection">
+      <div id="allHistory" class="saveHistory" onsave="saveAll()" onload="loadAll()">
+      </div>
+      <font color="DarkGray"></font><p /><p />
+      <div id="introductionSection" class="section">
+    <p>Transactions are groups of operations that are combined into logical units of work. They are used to control and maintain the consistency and integrity of each action in a transaction, despite errors that might occur in the system. </p>
+    <p>With Microsoft SQL Server 2005 JDBC Driver, transactions can be either local or distributed. Transactions can also use isolation levels. For more information about the isolation levels supported by the JDBC driver, see <a href="2c41e23a-da6c-4650-b5fc-b5fe53ba65c3.htm">Understanding Isolation Levels</a>.</p>
+  </div>
+      <h1 class="heading">Using Local Transactions</h1>
+      <div id="sectionSection" class="section">
+        <content xmlns="http://ddue.schemas.microsoft.com/authoring/2003/5">
+      <p xmlns="">A transaction is considered to be local when it is a single-phase transaction, and it is handled by the database directly. The JDBC driver supports local transactions by using various methods of the <a href="937292a6-1525-423e-a2b2-a18fd34c2893.htm">SQLServerConnection</a> class, including <a href="db1e22d2-e53f-474e-8c99-cb1fff7f491a.htm">setAutoCommit</a>, <a href="c7346165-51bf-4844-b64c-29833c147236.htm">commit</a> and <a href="7adb6772-4047-4d8e-931d-b3d20eec44b5.htm">rollback</a>. Local transactions are typically managed explicitly by the application or automatically by the J2EE application server.</p>
+      <p xmlns="">The following example performs a local transaction consisting of two separate statements in the <code>try</code> block. The statements are run against the Production.ScrapReason table in the AdventureWorks SQL Server 2005 sample database, and they are committed if no exceptions are thrown. The code in the <code>catch</code> block rolls back the transaction if an exception is thrown.</p>
+      <div class="sampleCode" xmlns=""><span codeLanguage="other"><pre>public static void executeTransaction(Connection con) {
+   try {
+      //Switch to manual transaction mode by setting
+      //autocommit to false. Note that this starts the first 
+      //manual transaction.
+      con.setAutoCommit(false);
+      Statement stmt = con.createStatement();
+      stmt.executeUpdate("INSERT INTO Production.ScrapReason(Name) VALUES('Wrong size')");
+      stmt.executeUpdate("INSERT INTO Production.ScrapReason(Name) VALUES('Wrong color')");
+      con.commit(); //This commits the transaction and starts a new one.
+      stmt.close(); //This turns off the transaction.
+      System.out.println("Transaction succeeded. Both records were written to the database.");
+   }
+   catch (SQLException ex) {
+      ex.printStackTrace();
+      try {
+         con.rollback();
+         System.out.println("Transaction failed. No records were written to the database.");
+      }
+      catch (SQLException se) {
+         se.printStackTrace();
+      }
+   }
+}</pre></span></div>
+    </content>
+      </div>
+      <h1 class="heading">Using Distributed Transactions</h1>
+      <div id="sectionSection" class="section">
+        <content xmlns="http://ddue.schemas.microsoft.com/authoring/2003/5">
+      <p xmlns="">A distributed transaction is a transaction that updates data on two or more networked databases while retaining the important atomic, consistent, isolated, and durable (ACID) properties of transaction processing. Distributed transaction support was added to the JDBC API in the JDBC 2.0 Optional API specification. The management of distributed transactions is typically performed automatically by the Java Transaction Service (JTS) transaction manager within a J2EE application server environment. However, Microsoft SQL Server 2005 JDBC Driver supports distributed transactions under any Java Transaction API (JTA) compliant transaction manager.</p>
+      <p xmlns="">The JDBC driver seamlessly integrates with Microsoft Distributed Transaction Coordinator (DTC) to provide true distributed transaction support with SQL Server 2000 and SQL Server 2005. DTC is a distributed transaction facility provided by Microsoft for Microsoft Windows systems. DTC uses proven transaction processing technology from Microsoft to support XA features such as the complete two-phase distributed commit protocol and the recovery of distributed transactions.</p>
+      <p xmlns="">The DTC service should be marked Automatic in Service Manager to make sure that it is running when the SQL Server service is started. Note that DTC must be enabled for XA Transactions by using the following steps:</p>
+      <ol xmlns=""><li>
+          From Control Panel, click Administrative Tools, and then click Component Services.<br></br>
+        </li><li>
+          Expand Component Services, right-click My Computer, and then select Properties.<br></br>
+        </li><li>
+          Click the MSDTC tab, and then click Security Configuration.<br></br>
+        </li><li>
+          Select the Enable XA Transactions checkbox, and then click OK. This will require a MSDTC service restart.<br></br>
+        </li><li>
+          Stop and then restart SQL Server to ensure that it syncs up with the MSDTC changes.<br></br>
+        </li></ol>
+      <p xmlns="">To enable DTC integration, you can use the <a href="95fc7b07-2498-4a7e-8f7f-ee0d86b598b4.htm">SQLServerXADataSource</a> class in your application.</p>
+      <div style="margin: .5em 1.5em .5em 1.5em" xmlns=""><b>Note: </b>
+        The components are included in the xa directory of the JDBC driver installation. See the xa_install.txt file in the xa directory to install these components.<p></p>
+      </div>
+    </content>
+      </div>
+      <h1 class="heading">Using XA Transactions</h1>
+      <div id="sectionSection" class="section">
+        <content xmlns="http://ddue.schemas.microsoft.com/authoring/2003/5">
+      <p xmlns="">The JDBC driver provides support for J2EE/JDBC 2.0 optional distributed transactions. JDBC connections obtained from the <b>SQLServerXADataSource</b> class can participate in standard distributed transaction processing environments such as J2EE application servers.</p>
+      <p xmlns="">The classes for the distributed transaction implementation are as follows:</p>
+      <h2 class="heading" xmlns=""></h2><table cellspacing="0" cellpadding="0" border="1" style="background-color: #CCCCCC;" xmlns=""><tr>
+            <th>
+              Class
+            </th>
+            <th>
+              Implements
+            </th>
+            <th>
+              Description
+            </th>
+          </tr><tr>
+          <td>
+            <p>com.microsoft.sqlserver.jdbc.SQLServerXADataSource</p>
+          </td>
+          <td>
+            <p>javax.sql.XADataSource</p>
+          </td>
+          <td>
+            <p>The class factory for distributed connections.</p>
+          </td>
+        </tr><tr>
+          <td>
+            <p>com.microsoft.sqlserver.jdbc.SQLServerXAResource</p>
+          </td>
+          <td>
+            <p>javax.transaction.xa.XAResource</p>
+          </td>
+          <td>
+            <p>The resource adaptor for the transaction manager.</p>
+          </td>
+        </tr></table>
+      <div style="margin: .5em 1.5em .5em 1.5em" xmlns=""><b>Note: </b>
+        XA distributed transaction connections are also pooled connections.<p></p>
+      </div>
+    </content>
+      </div>
+      <span id="seeAlsoSpan">
+        <h1 class="heading">
+          See Also
+        </h1>
+        <div id="seeAlsoSection" class="section">
+          <a href="afbb776f-05dc-4e79-bb25-2c340483e401.htm">Performing Transactions with the JDBC Driver</a>
+        </div>
+      </span>
+      <!--[if gte IE 5]>
+			<tool:tip element="seeAlsoToolTip" avoidmouse="false"/><tool:tip element="languageFilterToolTip" avoidmouse="false"/>
+		<![endif]-->
+      <div id="footer" class="section">
+        <hr /><A NAME="feedback"></A><span id="fb" class="feedbackcss"></span>
+		<a href="9bad553b-9e70-4696-8499-2e35f772a1e0.htm">
+			
+			© 2006 Microsoft Corporation. All rights reserved.
+		</a>
+ 	
+      </div>
+    </div>
+  </body>
+</html>

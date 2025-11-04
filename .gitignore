@@ -1,0 +1,118 @@
+# Cherry Picker - Historical Archive .gitignore
+
+# Compiled Java files
+*.class
+*.jar.original
+
+# Java package files (keep the dependency JARs but ignore locally built ones)
+# Note: We keep javajars/*.jar since these are dependencies
+
+# Build directories
+/build/
+/dist/
+/target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Eclipse
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+local.properties
+.loadpath
+.recommenders
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+out/
+
+# Generated output files
+*.pdf
+*.txt.output
+*Forecast.txt
+
+# Database files
+*.mdf
+*.ldf
+*.sdf
+
+# Log files
+*.log
+*.log.*
+
+# Backup files - large database backups
+backup/
+*.backup
+*.bak
+*.gz
+*.zip
+*~
+*.012306*
+*.081306*
+*.081406*
+*.081506*
+*.081606*
+*.081806*
+*.082206*
+*.101506*
+Copy of *
+
+# Temporary files
+temp/
+*.tmp
+.temp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Credentials and sensitive data
+*credentials*
+*password*
+*secret*
+config.properties
+database.properties
+
+# Generated reports and data
+reports/
+output/
+data/exports/
+
+# Windows specific
+$RECYCLE.BIN/
+*.lnk
+
+# Keep these specific files/directories
+!javajars/*.jar
+!cpconfig/*.xml
+!*.md
+!LICENSE
+
+# Exclude personal/internal documentation (not for public GitHub)
+RESUME_SUMMARY.md

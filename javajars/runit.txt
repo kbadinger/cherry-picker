@@ -1,0 +1,1 @@
+java -classpath "OpenForecast-0.4.0.jar;.;mssqlserver.jar;msbase.jar;shiftone-jrat.jar;msutil.jar" CpForecasting 10/25/05 10/25/05

@@ -1,0 +1,37 @@
+<sixx.object sixx.id="0" sixx.type="CpFilterSystem" >
+	<sixx.object sixx.id="1" sixx.name="groupA" sixx.type="CpFilterComponent" >
+		<sixx.object sixx.id="2" sixx.name="duration" sixx.type="SmallInteger" >0</sixx.object>
+		<sixx.object sixx.id="3" sixx.name="positiveFilters" sixx.type="OrderedCollection" >
+		</sixx.object>
+		<sixx.object sixx.id="4" sixx.name="negativeFilters" sixx.type="OrderedCollection" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="5" sixx.name="groupB" sixx.type="CpFilterComponent" >
+		<sixx.object sixx.idref="2" sixx.name="duration" ></sixx.object>
+		<sixx.object sixx.id="6" sixx.name="positiveFilters" sixx.type="OrderedCollection" >
+		</sixx.object>
+		<sixx.object sixx.id="7" sixx.name="negativeFilters" sixx.type="OrderedCollection" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="8" sixx.name="groupC" sixx.type="CpFilterComponent" >
+		<sixx.object sixx.id="9" sixx.name="duration" sixx.type="SmallInteger" >30</sixx.object>
+		<sixx.object sixx.id="10" sixx.name="positiveFilters" sixx.type="OrderedCollection" >
+			<sixx.object sixx.id="11" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.id="12" sixx.name="name" sixx.type="Symbol" >totalTransactionRollingAverage</sixx.object>
+				<sixx.object sixx.id="13" sixx.name="times" sixx.type="SmallInteger" >1</sixx.object>
+				<sixx.object sixx.id="14" sixx.name="value" sixx.type="Float" >1.0</sixx.object>
+				<sixx.object sixx.id="15" sixx.name="period" sixx.type="True" >true</sixx.object>
+				<sixx.object sixx.id="16" sixx.name="displayname" sixx.type="String" >TotalTransactionRollingAverage</sixx.object>
+				<sixx.object sixx.idref="12" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.id="17" sixx.name="index" sixx.type="UndefinedObject" >nil</sixx.object>
+				<sixx.object sixx.id="18" sixx.name="detailedExplaination" sixx.type="String" >test</sixx.object>
+				<sixx.object sixx.idref="17" sixx.name="belowValue" ></sixx.object>
+			</sixx.object>
+		</sixx.object>
+		<sixx.object sixx.id="19" sixx.name="negativeFilters" sixx.type="OrderedCollection" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.idref="17" sixx.name="statistics" ></sixx.object>
+	<sixx.object sixx.id="20" sixx.name="description" sixx.type="String" >Basic Filtering</sixx.object>
+	<sixx.object sixx.id="21" sixx.name="version" sixx.type="String" >082006.15.7.4</sixx.object>
+</sixx.object>

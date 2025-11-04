@@ -1,0 +1,179 @@
+BODY
+{
+	background:#FFFFFF;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:75%;
+	margin-top:0;
+	margin-bottom:0;
+	margin-left:0;
+	margin-right:0;
+	width:100%;
+}
+
+.anchor
+{
+	margin-left:15px;
+	line-height:120%;
+}
+
+.inneranchor
+{
+	line-height:120%;
+}
+				
+
+			    
+.hide-level6
+{
+display: none;
+
+	margin-left:1.2em;
+
+line-height:120%;
+}
+		
+.hide-level5
+{
+display: none;
+
+	margin-left:1.2em;
+
+line-height:120%;
+}
+		
+.hide-level4
+{
+display: none;
+
+	margin-left:1.2em;
+
+line-height:120%;
+}
+		
+.hide-level3
+{
+display: none;
+
+	margin-left:1.2em;
+
+line-height:120%;
+}
+		
+.hide-level2
+{
+display: none;
+		        
+margin-left:2.4em;
+
+line-height:120%;
+}
+		
+.hide-level1
+{
+display: none;
+		        
+margin-left:1.2em;
+
+line-height:120%;
+}
+
+
+.plusminus
+{
+	font-family:verdana;
+	font-size:70.5%;
+	background-color:white;
+	border-color:black;
+	border-style:solid;
+	border-width:0.1em;
+	width:1.2em;
+	text-align:center;
+	line-height:75%;
+	background-color:white;
+	cursor:pointer;
+	cursor:hand;
+}
+
+a:link { text-decoration:none;
+			color:black;
+		}
+		
+a:visited{ text-decoration:none;
+			color:black;
+			}
+a:active {
+			text-decoration:none;
+			color:black;
+			background:silver;
+			}
+
+
+div.navbar
+{
+	background-color:#CCCCCC;
+	margin-left:2;
+	margin-right:2; 
+	margin-top:2; 
+	margin-bottom:0;
+	margin-width:2;
+	margin-height:2;
+	font-size:100%;
+	border-top-style:solid;
+	border-top-width:5;
+	border-top-color:#CCCCCC;
+	border-left-style:solid;
+	border-left-width:5;
+	border-left-color:#CCCCCC;
+	border-right-style:solid;
+	border-right-width:5;
+	border-right-color:#CCCCCC;
+	border-bottom-style:solid;
+	border-bottom-width:5;
+	border-bottom-color:#CCCCCC;
+	width:105%;
+
+}
+
+span.navbarcss a:active 
+{
+	text-decoration:none;
+	color:black;
+}
+
+
+span.navbarcss a:link
+{
+	text-decoration: 	none ;
+	color:			#FFFFFF;
+}
+
+span.navbarcss a:visited
+{
+	text-decoration: 	none ;
+	color: 			#000000;
+}
+
+span.navbarcss a:hover
+{
+	color:#3366FF;
+}
+
+span.navbarcss table
+{
+	background-color:#CCCCCC;
+	border:0;
+  	width:100%;
+}
+
+span.navbarcss table tr
+{
+	background-color:#CCCCCC;
+	border:0;
+	width:100%;
+}
+
+span.navbarcss table td
+{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:100%;	
+}

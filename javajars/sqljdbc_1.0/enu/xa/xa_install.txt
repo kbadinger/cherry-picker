@@ -1,0 +1,61 @@
+MS DTC Interface Installation Instructions
+Microsoft SQL Server 2005 JDBC Driver
+Version 1.0
+January 2006
+
+This installation is required if you want to use XA data sources in
+conjunction with Microsoft Distributed Transaction Coordinator.
+
+1. Ensure Microsoft Distributed Transaction Coordinator is installed 
+   and running on every SQL Server machine that will participate in 
+   distributed transactions.
+
+2. Copy the sqljdbc_xa.dll from this directory to the Binn directory
+   of every SQL Server machine that will participate in distributed transactions.  
+
+NOTE:
+
+   If you are on a 32-bit processor, please use the sqljdbc_xa.dll 
+   file in the folder x86.
+
+   If you are on a 64-bit x64 processor, please use the sqljdbc_xa.dll 
+   file in the folder x64.
+
+3. Execute the database script xa_install.sql on every SQL Server 
+   machine that will participate in distributed transactions.
+
+4. To grant permissions to a specific user to participate in 
+   distributed transactions with the Microsoft SQL Server 2005 
+   JDBC Driver, add the user to the SqlJDBCXAUser role.
+
+
+ADDITIONAL INSTRUCTIONS
+-----------------------
+
+Issue#1 - XAResource.setTransactionTimeout Failure
+
+Note that XAResource.setTransactionTimeout will not work at all 
+unless the following hotfix is applied to each SQL Server machine
+that is participating in XA transactions:
+
+"899756 FIX: MSDTC does not detect process termination, and MSDTC
+cannot set time-out values for XA transactions in Windows Server 2003"
+http://support.microsoft.com/kb/899756.
+
+Without this fix the only valid timeout value is the default value
+of 0, meaning infinite timeout.
+
+
+Issue#2 - XA Transaction Failure On Windows XP
+
+In addition, XA transactions will not work at all if the SQL Server 
+is running on Windows XP unless the following hotfix is applied:
+
+"Performance Slows When You Use XA Transactions with SQL Server"
+http://support.microsoft.com/kb/318818
+
+Note this issue only applies when the SQL Server that is participating
+in the XA transaction is running on Windows XP. Client applications 
+running on Windows XP connecting to a remote SQL Server that is not 
+running on Windows XP can participate in XA transactions. This issue
+does not apply to Windows 2000 and Windows 2003.

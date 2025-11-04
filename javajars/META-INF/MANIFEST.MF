@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Class-Path: . itext-1.4.3.jar jfreechart-1.0.1.jar jcommon-1.0.5.jar s
+ qljdbc.jar
+Main-Class: CpCharting
+

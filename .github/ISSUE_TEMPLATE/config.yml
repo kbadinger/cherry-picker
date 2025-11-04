@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Issues
+    url: https://github.com/yourusername/cherry-picker/blob/main/SECURITY.md
+    about: This is historical code with known vulnerabilities. See SECURITY.md for details.
+  - name: Feature Requests (NOT ACCEPTED)
+    url: https://github.com/yourusername/cherry-picker/blob/main/CONTRIBUTING.md
+    about: This is a historical archive. Feature requests and code changes are not accepted.

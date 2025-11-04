@@ -1,0 +1,59 @@
+MIT License
+
+Copyright (c) 2006-2007 Kevin Badinger
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+ADDITIONAL DISCLAIMERS FOR HISTORICAL ARCHIVE
+================================================================================
+
+This code is provided as a HISTORICAL ARCHIVE for educational purposes only.
+
+IMPORTANT WARNINGS:
+
+1. SECURITY VULNERABILITIES: This software uses libraries from 2005-2006 with
+   known security vulnerabilities. DO NOT use in production environments.
+
+2. OUTDATED PRACTICES: The code contains practices that were acceptable in 2006
+   but are now considered security risks (hardcoded credentials, SQL injection
+   vulnerabilities, etc.).
+
+3. NO FINANCIAL ADVICE: This software was used for personal trading research.
+   It does not constitute financial advice. Trading stocks involves risk of loss.
+
+4. NO SUPPORT: This is an archived project. No bug fixes, updates, or support
+   will be provided.
+
+5. THIRD-PARTY LIBRARIES: This project depends on third-party libraries (iText,
+   JFreeChart, OpenForecast, Microsoft JDBC drivers) which have their own licenses
+   and are not included in this repository. Users must obtain these separately.
+
+6. EDUCATIONAL PURPOSE: This archive exists to document the evolution of retail
+   algorithmic trading and demonstrate quantitative analysis techniques from the
+   mid-2000s era.
+
+By using this software, you acknowledge that:
+- You understand this is historical code from 2006-2007
+- You will not use it for actual trading without significant modernization
+- You accept all risks associated with studying and running legacy code
+- The author bears no responsibility for any losses, damages, or security
+  incidents arising from use of this software
+
+================================================================================

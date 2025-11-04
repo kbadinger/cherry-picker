@@ -1,0 +1,166 @@
+﻿<html DIR="LTR" xmlns:tool="http://www.microsoft.com/tooltip" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ddue="http://ddue.schemas.microsoft.com/authoring/2003/5" xmlns:MSHelp="http://msdn.microsoft.com/mshelp">
+  <head>
+    <META HTTP-EQUIV="Content-Type" CONTENT="text/html; CHARSET=utf-8" />
+    <META NAME="save" CONTENT="history" />
+    <title>Building the Connection URL</title>
+    
+    <link rel="stylesheet" type="text/css" href="../local/Classic.css">
+      
+    </link>
+    
+    <script src="../local/script_loc.js">
+      
+    </script>
+    <script src="../local/script_main.js">
+      
+    </script>
+  </head>
+  <body style="display: none;">
+    <!--Topic built:1/12/2006-->
+<input type="hidden" id="userDataCache" class="userDataStyle">
+    </input>
+    <input type="hidden" id="hiddenScrollOffset">
+    </input>
+    <div id="header">
+      <table>
+
+        <tr>
+          <td align="left">
+            <span id="headerBold">Building the Connection URL</span>
+          </td>
+        </tr>
+      </table>
+      <IMG id="SeeAlso1" style="display:none; height:0; width:0;" src="../local/SeeAlso1a.gif">
+        
+      </IMG>
+      <IMG id="SeeAlso2" style="display:none; height:0; width:0;" src="../local/SeeAlso1c.gif">
+        
+      </IMG>
+      <IMG id="Filter1" style="display:none; height:0; width:0;" src="../local/Filter1a.gif">
+        
+      </IMG>
+      <IMG id="Filter2" style="display:none; height:0; width:0;" src="../local/Filter1c.gif">
+        
+      </IMG>
+      <span style="display:none" id="languageSpan">
+        <h1 class="heading">
+          Language
+        </h1>
+        <div id="selectLanguage" class="section">
+          <div class="languageFilter" id="VisualBasic" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            Visual Basic
+          </div>
+          <div class="languageFilter" id="CSharp" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            C#
+          </div>
+          <div class="languageFilter" id="ManagedCPlusPlus" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            C++
+          </div>
+          <div class="languageFilter" id="JSharp" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            J#
+          </div>
+          <div class="languageFilter" id="JScript" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            JScript
+          </div>
+          <div class="languageFilter" id="all" onclick="ChangeLanguage(this.id)" onkeypress="ChangeLanguage_CheckKey(this.id)" tabindex="0">
+            (Show All)
+          </div>
+        </div>
+      </span>
+    </div>
+    <div id="mainSection">
+      <div id="allHistory" class="saveHistory" onsave="saveAll()" onload="loadAll()">
+      </div>
+      <font color="DarkGray"></font><p /><p />
+      <div id="introductionSection" class="section">
+    <p>The general form of the connection URL is</p>
+    <p><code>jdbc:sqlserver://serverName\instance:port;property=value[;property=value]</code></p>
+    <p>where:</p>
+    <ul><li>
+        jdbc:sqlserver:// (Required) is known as the sub-protocol and is constant. <br></br>
+      </li><li>
+        <b>serverName</b> (Optional) is the address of the server to connect to. This could be a DNS or IP address, or it could be localhost or 127.0.0.1 for the local computer. This can also be specified by using the serverName and instanceName named value pairs, but duplicates are not allowed.<br></br>
+      </li><li>
+        instanceName (Optional) is the instance to connect to on serverName. If not specified, a connection to the default instance is made.<br></br>
+      </li><li>
+        <b>port</b> (Optional) is the port to connect to on serverName. The default is 1433. If you are using the default, you do not have to specify the port, nor its preceding ':', in the URL. This can also be specified by using the portNumber named value pair.<br></br>
+      </li></ul>
+    <div style="margin: .5em 1.5em .5em 1.5em"><b>Note: </b>
+      For optimal connection performance, you should set the portNumber when connecting to a named instance. This will avoid a round trip to the server to determine the port number.<p></p>
+    </div>
+    <ul><li>
+        <b>property</b> (Optional) is one or more option connection properties. For more information, see <a href="f1b62700-f046-488d-bd6b-a5cd8fc345b7.htm">Setting the Connection Properties</a>. Any property from the list can be specified. Properties can only be delimited by using the semi-colon (';'), and they cannot be duplicated. <br></br>
+      </li></ul>
+    <div style="margin: .5em 1.5em .5em 1.5em"><b>Caution: </b>
+      For security purposes, you should avoid building the connection URLs based on user input. You should only specify the server name and driver in the URL. For user name and password values, use the connection property collections. For more information about security in your JDBC applications, see <a href="90724ec6-a9cb-43ef-903e-793f89410bc0.htm">Securing JDBC Driver Applications</a>.<p></p>
+    </div>
+  </div>
+      <h1 class="heading">Connection Examples</h1>
+      <div id="sectionSection" class="section">
+        <content xmlns="http://ddue.schemas.microsoft.com/authoring/2003/5">
+      <p xmlns="">Connect to the default database on the local computer:</p>
+      <p xmlns=""><code>jdbc:sqlserver://localhost;user=MyUserName;password=*****</code></p>
+      <p xmlns="">Connect to a named database on a remote server:</p>
+      <p xmlns=""><code>jdbc:sqlserver://localhost;databaseName=AdventureWorks;user=MyUserName;password=*****</code></p>
+      <p xmlns="">Connect on the non-default port 4000 to the remote server:</p>
+      <p xmlns=""><code>jdbc:sqlserver://localhost:4000;databaseName=AdventureWorks;user=MyUserName;password=*****</code></p>
+      <p xmlns="">Connect specifying a customized application name:</p>
+      <p xmlns=""><code>jdbc:sqlserver://localhost;databaseName=AdventureWorks;user=MyUserName;password=*****;applicationName=MyApp</code></p>
+    </content>
+      </div>
+      <h1 class="heading">Named and Multiple SQL Server Instances</h1>
+      <div id="sectionSection" class="section">
+        <content xmlns="http://ddue.schemas.microsoft.com/authoring/2003/5">
+      <p xmlns="">SQL Server 2000 and SQL Server 2005 allow for the installation of multiple database instances per server. Each instance is identified by a specific name. To connect to a named instance of SQL Server, you can either specify the port number of the named instance (preferred), or you can specify the instance name as a JDBC URL property or a <b>datasource</b> property. If no instance name or port number property is specified, a connection to the default instance is created. See the following examples:</p>
+      <p xmlns="">To use a port number, do the following:</p>
+      <p xmlns=""><code>jdbc:sqlserver://localhost:5555;user=MyUserName;&lt;more properties as required&gt;</code></p>
+      <p xmlns="">To use a JDBC URL, do the following:</p>
+      <p xmlns=""><code>jdbc:sqlserver://localhost\instance1;user=MyUserName;&lt;more properties as required&gt;</code></p>
+      <p xmlns="">To use a named property, do the following:</p>
+      <p xmlns=""><code>jdbc:sqlserver://localhost\instanceName=instance1;user=MyUserName;&lt;more properties as required&gt;</code></p>
+    </content>
+      </div>
+      <h1 class="heading">Escaping Values in the Connection URL</h1>
+      <div id="sectionSection" class="section">
+        <content xmlns="http://ddue.schemas.microsoft.com/authoring/2003/5">
+      <p xmlns="">You might have to escape certain parts of the connection URL values due to the inclusion of special characters such as spaces, semicolons, and quotation marks. The JDBC driver supports escaping these characters if they are contained between braces. For example, {;} escapes a semicolon.</p>
+      <p xmlns="">Escaped values can contain special characters (especially '=', ';', '[]', and space) but cannot contain braces. Values that must be escaped and contain braces should be added to a properties collection.</p>
+      <div style="margin: .5em 1.5em .5em 1.5em" xmlns=""><b>Note: </b>
+        White space inside of the braces is literal and not trimmed.<p></p>
+      </div>
+    </content>
+      </div>
+      <h1 class="heading">Connecting with IPv6 Addresses</h1>
+      <div id="sectionSection" class="section">
+        <content xmlns="http://ddue.schemas.microsoft.com/authoring/2003/5">
+      <p xmlns="">The JDBC driver supports the use of IPv6 addresses with the connection properties collection, and with the serverName connection string property. The initial serverName value, such as jdbc:<i>sqlserver</i>://<i>serverName</i>, is not supported for IPv6 addresses in connection strings. Using a name for <i>serverName</i> instead of raw IPv6 address will work in all cases in the connection. The following examples provide more information.</p>
+      <p xmlns=""><b>To use the serverName property</b></p>
+      <p xmlns=""><code>jdbc:sqlserver://;serverName=3ffe:8311:eeee:f70f:0:5eae:10.203.31.9\\instance1;user=MyUserName;password=*****</code></p>
+      <p xmlns=""><b>To use the properties collection</b></p>
+      <p xmlns=""><code>Properties pro = new Properties();</code></p>
+      <p xmlns=""><code>pro.setProperty("serverName", "serverName=3ffe:8311:eeee:f70f:0:5eae:10.203.31.9\\instance1");</code></p>
+      <p xmlns=""><code>Connection con = DriverManager.getConnection("jdbc:sqlserver://;user=MyUserName;password=*****;", pro);</code></p>
+    </content>
+      </div>
+      <span id="seeAlsoSpan">
+        <h1 class="heading">
+          See Also
+        </h1>
+        <div id="seeAlsoSection" class="section">
+          <a href="94bcfbe3-f00e-4774-bda8-bb7577518fec.htm">Connecting to SQL Server with the JDBC Driver</a>
+        </div>
+      </span>
+      <!--[if gte IE 5]>
+			<tool:tip element="seeAlsoToolTip" avoidmouse="false"/><tool:tip element="languageFilterToolTip" avoidmouse="false"/>
+		<![endif]-->
+      <div id="footer" class="section">
+        <hr /><A NAME="feedback"></A><span id="fb" class="feedbackcss"></span>
+		<a href="9bad553b-9e70-4696-8499-2e35f772a1e0.htm">
+			
+			© 2006 Microsoft Corporation. All rights reserved.
+		</a>
+ 	
+      </div>
+    </div>
+  </body>
+</html>

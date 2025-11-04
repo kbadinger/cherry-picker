@@ -1,0 +1,246 @@
+<sixx.object sixx.id="0" sixx.type="CpFilterSystem" >
+	<sixx.object sixx.id="1" sixx.name="groupA" sixx.type="CpFilterComponent" >
+		<sixx.object sixx.id="2" sixx.name="duration" sixx.type="SmallInteger" >30</sixx.object>
+		<sixx.object sixx.id="3" sixx.name="positiveFilters" sixx.type="OrderedCollection" >
+			<sixx.object sixx.id="4" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.id="5" sixx.name="name" sixx.type="Symbol" >totalTransactionRollingAverage</sixx.object>
+				<sixx.object sixx.id="6" sixx.name="times" sixx.type="SmallInteger" >1</sixx.object>
+				<sixx.object sixx.id="7" sixx.name="value" sixx.type="Float" >2.0</sixx.object>
+				<sixx.object sixx.id="8" sixx.name="period" sixx.type="True" >true</sixx.object>
+				<sixx.object sixx.id="9" sixx.name="displayname" sixx.type="String" >TotalTransactionRollingAverage</sixx.object>
+				<sixx.object sixx.idref="5" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.id="10" sixx.name="index" sixx.type="UndefinedObject" >nil</sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+		</sixx.object>
+		<sixx.object sixx.id="11" sixx.name="negativeFilters" sixx.type="OrderedCollection" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="12" sixx.name="groupB" sixx.type="CpFilterComponent" >
+		<sixx.object sixx.id="13" sixx.name="duration" sixx.type="SmallInteger" >100</sixx.object>
+		<sixx.object sixx.id="14" sixx.name="positiveFilters" sixx.type="OrderedCollection" >
+			<sixx.object sixx.id="15" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.id="16" sixx.name="name" sixx.type="Symbol" >noiseFactorRollingGe</sixx.object>
+				<sixx.object sixx.id="17" sixx.name="times" sixx.type="SmallInteger" >6</sixx.object>
+				<sixx.object sixx.id="18" sixx.name="value" sixx.type="Float" >0.85</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.id="19" sixx.name="displayname" sixx.type="String" >NoiseFactorRollingGe</sixx.object>
+				<sixx.object sixx.idref="16" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.id="20" sixx.name="detailedExplaination" sixx.type="String" >test</sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="21" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="16" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.id="22" sixx.name="times" sixx.type="SmallInteger" >5</sixx.object>
+				<sixx.object sixx.id="23" sixx.name="value" sixx.type="Float" >0.9</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.idref="19" sixx.name="displayname" ></sixx.object>
+				<sixx.object sixx.idref="16" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="20" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="24" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="16" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.id="25" sixx.name="times" sixx.type="SmallInteger" >2</sixx.object>
+				<sixx.object sixx.id="26" sixx.name="value" sixx.type="Float" >0.95</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.idref="19" sixx.name="displayname" ></sixx.object>
+				<sixx.object sixx.idref="16" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="20" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="27" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.id="28" sixx.name="name" sixx.type="Symbol" >noiseFactorRollingSp</sixx.object>
+				<sixx.object sixx.idref="22" sixx.name="times" ></sixx.object>
+				<sixx.object sixx.id="29" sixx.name="value" sixx.type="Float" >0.5</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.id="30" sixx.name="displayname" sixx.type="String" >NoiseFactorRollingSp</sixx.object>
+				<sixx.object sixx.idref="28" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="31" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="28" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.idref="25" sixx.name="times" ></sixx.object>
+				<sixx.object sixx.id="32" sixx.name="value" sixx.type="Float" >0.75</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.idref="30" sixx.name="displayname" ></sixx.object>
+				<sixx.object sixx.idref="28" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="33" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="28" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.idref="6" sixx.name="times" ></sixx.object>
+				<sixx.object sixx.id="34" sixx.name="value" sixx.type="Float" >0.0</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.idref="30" sixx.name="displayname" ></sixx.object>
+				<sixx.object sixx.idref="28" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="35" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.id="36" sixx.name="name" sixx.type="Symbol" >overlappedRollingAverage</sixx.object>
+				<sixx.object sixx.idref="25" sixx.name="times" ></sixx.object>
+				<sixx.object sixx.id="37" sixx.name="value" sixx.type="Float" >0.0015</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.id="38" sixx.name="displayname" sixx.type="String" >OverlappedRollingAverage</sixx.object>
+				<sixx.object sixx.idref="36" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="39" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="36" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.idref="6" sixx.name="times" ></sixx.object>
+				<sixx.object sixx.id="40" sixx.name="value" sixx.type="Float" >0.003</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.idref="38" sixx.name="displayname" ></sixx.object>
+				<sixx.object sixx.idref="36" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="41" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="36" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.idref="22" sixx.name="times" ></sixx.object>
+				<sixx.object sixx.id="42" sixx.name="value" sixx.type="Float" >0.001</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.idref="38" sixx.name="displayname" ></sixx.object>
+				<sixx.object sixx.idref="36" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="43" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="5" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.idref="22" sixx.name="times" ></sixx.object>
+				<sixx.object sixx.id="44" sixx.name="value" sixx.type="Float" >2.5</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.idref="9" sixx.name="displayname" ></sixx.object>
+				<sixx.object sixx.idref="5" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="45" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.id="46" sixx.name="name" sixx.type="Symbol" >transactionDivergence</sixx.object>
+				<sixx.object sixx.idref="25" sixx.name="times" ></sixx.object>
+				<sixx.object sixx.id="47" sixx.name="value" sixx.type="Float" >0.1</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.id="48" sixx.name="displayname" sixx.type="String" >TransactionDivergence</sixx.object>
+				<sixx.object sixx.idref="46" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="49" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="46" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.id="50" sixx.name="times" sixx.type="SmallInteger" >4</sixx.object>
+				<sixx.object sixx.id="51" sixx.name="value" sixx.type="Float" >0.05</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.idref="48" sixx.name="displayname" ></sixx.object>
+				<sixx.object sixx.idref="46" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+		</sixx.object>
+		<sixx.object sixx.id="52" sixx.name="negativeFilters" sixx.type="OrderedCollection" >
+			<sixx.object sixx.id="53" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="36" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.id="54" sixx.name="times" sixx.type="Float" >3.0</sixx.object>
+				<sixx.object sixx.id="55" sixx.name="value" sixx.type="Float" >-0.001</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.id="56" sixx.name="displayname" sixx.type="String" >OverlappedRollingAverage</sixx.object>
+				<sixx.object sixx.idref="36" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="57" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="36" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.id="58" sixx.name="times" sixx.type="Float" >1.0</sixx.object>
+				<sixx.object sixx.id="59" sixx.name="value" sixx.type="Float" >0.0</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.idref="56" sixx.name="displayname" ></sixx.object>
+				<sixx.object sixx.idref="36" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="60" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="46" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.id="61" sixx.name="times" sixx.type="Float" >2.0</sixx.object>
+				<sixx.object sixx.id="62" sixx.name="value" sixx.type="Float" >-0.2</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.id="63" sixx.name="displayname" sixx.type="String" >TransactionDivergence</sixx.object>
+				<sixx.object sixx.idref="46" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="64" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="16" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.id="65" sixx.name="times" sixx.type="Float" >1.0</sixx.object>
+				<sixx.object sixx.id="66" sixx.name="value" sixx.type="Float" >0.7</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.id="67" sixx.name="displayname" sixx.type="String" >NoiseFactorRollingGe</sixx.object>
+				<sixx.object sixx.idref="16" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.id="68" sixx.name="groupC" sixx.type="CpFilterComponent" >
+		<sixx.object sixx.id="69" sixx.name="duration" sixx.type="SmallInteger" >60</sixx.object>
+		<sixx.object sixx.id="70" sixx.name="positiveFilters" sixx.type="OrderedCollection" >
+			<sixx.object sixx.id="71" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="46" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.idref="25" sixx.name="times" ></sixx.object>
+				<sixx.object sixx.id="72" sixx.name="value" sixx.type="Float" >0.05</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.id="73" sixx.name="displayname" sixx.type="String" >TransactionDivergence</sixx.object>
+				<sixx.object sixx.idref="46" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="74" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="46" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.idref="6" sixx.name="times" ></sixx.object>
+				<sixx.object sixx.id="75" sixx.name="value" sixx.type="Float" >0.1</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.idref="73" sixx.name="displayname" ></sixx.object>
+				<sixx.object sixx.idref="46" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="76" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="28" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.idref="6" sixx.name="times" ></sixx.object>
+				<sixx.object sixx.id="77" sixx.name="value" sixx.type="Float" >0.75</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.id="78" sixx.name="displayname" sixx.type="String" >NoiseFactorRollingSp</sixx.object>
+				<sixx.object sixx.idref="28" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="79" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="28" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.idref="25" sixx.name="times" ></sixx.object>
+				<sixx.object sixx.id="80" sixx.name="value" sixx.type="Float" >0.5</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.idref="78" sixx.name="displayname" ></sixx.object>
+				<sixx.object sixx.idref="28" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+			<sixx.object sixx.id="81" sixx.type="CpFilterEntry" >
+				<sixx.object sixx.idref="36" sixx.name="name" ></sixx.object>
+				<sixx.object sixx.idref="25" sixx.name="times" ></sixx.object>
+				<sixx.object sixx.id="82" sixx.name="value" sixx.type="Float" >0.0015</sixx.object>
+				<sixx.object sixx.idref="8" sixx.name="period" ></sixx.object>
+				<sixx.object sixx.id="83" sixx.name="displayname" sixx.type="String" >OverlappedRollingAverage</sixx.object>
+				<sixx.object sixx.idref="36" sixx.name="method" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="index" ></sixx.object>
+				<sixx.object sixx.idref="10" sixx.name="detailedExplaination" ></sixx.object>
+			</sixx.object>
+		</sixx.object>
+		<sixx.object sixx.id="84" sixx.name="negativeFilters" sixx.type="OrderedCollection" >
+		</sixx.object>
+	</sixx.object>
+	<sixx.object sixx.idref="10" sixx.name="statistics" ></sixx.object>
+	<sixx.object sixx.id="85" sixx.name="description" sixx.type="String" >New Description</sixx.object>
+	<sixx.object sixx.idref="10" sixx.name="version" ></sixx.object>
+</sixx.object>
